@@ -1,0 +1,14 @@
+{
+  "_comment_gemini_model": "gemini-3-flash-preview | gemini-3-pro-preview | gemini-2.5-flash",
+  "gemini_model": "auto-gemini-3",
+  "_comment_copilot_model": "claude-sonnet-4.5 | claude-haiku-4.5 | claude-opus-4.5 | gpt-5 | gpt-5-mini | gpt-5.2 | gemini-3-pro-preview",
+  "copilot_model": "claude-sonnet-4.6",
+  "claude_model": "claude-sonnet-4-6",
+  "_comment_codex_model": "gpt-5.5 high | gpt-5.5 medium | gpt-5.5 low | o3 | o4-mini | gpt-4.1 | (空白=預設)",
+  "codex_model": "",
+  "max_words_per_round": 300,
+  "participants": [
+    "gemini",
+    "copilot"
+  ]
+}
